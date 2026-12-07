@@ -66,3 +66,11 @@
   flex-wrap: wrap;
   gap: 20px;
 }
+
+/* Logotipo en blanco del pie */
+.footer__logo {
+  align-self: flex-start;
+  width: auto;
+  height: 56px;
+  margin-bottom: 8px;
+}
