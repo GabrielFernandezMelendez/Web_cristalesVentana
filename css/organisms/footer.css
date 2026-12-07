@@ -33,6 +33,10 @@
   color: #ffffff;
 }
 
+.footer__title--spaced {
+  margin-top: 14px;
+}
+
 .footer__brand {
   font-family: var(--font-head);
   font-size: 1.35rem;
