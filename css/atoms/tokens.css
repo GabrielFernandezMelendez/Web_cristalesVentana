@@ -4,10 +4,14 @@
    ========================================================== */
 
 :root {
-  /* Colores de marca */
+  /* Colores del logotipo de Cristalería López Gijón */
+  --c-logo-red: #FF0000;     /* "LOPEZGIJON" y favicon */
+  --c-logo-ink: #2B2A29;     /* "CRISTALERIA" */
+
+  /* Colores de marca de la web */
   --c-ink: #1B1F24;          /* Tinta: textos y fondos oscuros */
   --c-ink-soft: #33383F;
-  --c-primary: #2F6F7E;      /* Verde vidrio: botones y acentos */
+  --c-primary: #2F6F7E;      /* Azul oficial (azul petróleo): botones, CTA y acentos */
   --c-primary-dark: #1F4F5A;
   --c-accent: #C9B99A;       /* Arena: detalles */
   --c-stone: #F4F1EC;        /* Piedra: fondos suaves */

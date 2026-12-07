@@ -10,6 +10,7 @@
 @import url('./molecules/card.css');
 @import url('./molecules/social.css');
 @import url('./molecules/map.css');
+@import url('./molecules/gallery.css');
 
 @import url('./organisms/header.css');
 @import url('./organisms/hero.css');

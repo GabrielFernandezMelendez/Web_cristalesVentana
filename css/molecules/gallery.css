@@ -1,0 +1,29 @@
+/* ==========================================================
+   MOLÉCULA: galería de trabajos realizados
+   Fotos verticales con pie de foto; en móvil, una por fila.
+   ========================================================== */
+
+.gallery {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.gallery__item {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: auto; /* anula el height del HTML para que mande el aspect-ratio */
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.gallery__item figcaption {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+}
