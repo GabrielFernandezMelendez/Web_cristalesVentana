@@ -64,68 +64,29 @@
   color: var(--c-accent);
 }
 
-/* Ventajas */
-.benefits {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
+/* Ventajas: rejilla 2x2 con las ventajas del cristal */
+.benefit-grid {
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 1.05rem;
-  color: var(--c-muted);
+  background: var(--c-line);
+  border: 1px solid var(--c-line);
 }
 
-.benefits li {
-  display: flex;
-  align-items: baseline;
-  gap: 14px;
-}
-
-.benefits li::before {
-  content: "";
-  flex-shrink: 0;
-  width: 18px;
-  height: 1px;
-  background: var(--c-primary);
-  transform: translateY(-4px);
-}
-
-/* Esquema de un doble acristalamiento hecho con CSS */
-.diagram {
-  margin: 0;
+.benefit-grid__item {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 20px;
-  padding: 48px;
-  background: var(--c-stone);
+  gap: 8px;
+  padding: 28px;
+  background: #ffffff;
 }
 
-.diagram__layers {
-  display: flex;
-  height: 240px;
-}
-
-.diagram__glass {
-  width: 26px;
-  background: linear-gradient(90deg, #9fc4c6, #d6e8e8);
-  border: 1px solid #7fa6a8;
-}
-
-.diagram__air {
-  width: 90px;
-  background: repeating-linear-gradient(180deg, var(--c-stone), var(--c-stone) 8px, #ebe5da 8px, #ebe5da 16px);
-  border-top: 10px solid var(--c-accent);
-  border-bottom: 10px solid var(--c-accent);
-}
-
-.diagram figcaption {
-  display: flex;
-  gap: 28px;
-  font-size: 0.85rem;
-  letter-spacing: 0.04em;
-  color: var(--c-muted);
+.benefit-grid__title {
+  font-family: var(--font-head);
+  font-size: 1.25rem;
 }
 
 /* Misión: cita sobre foto oscurecida */
