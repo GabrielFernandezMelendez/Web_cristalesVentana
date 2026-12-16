@@ -11,8 +11,8 @@
   /* Colores de marca de la web */
   --c-ink: #1B1F24;          /* Tinta: textos y fondos oscuros */
   --c-ink-soft: #33383F;
-  --c-primary: #2F6F7E;      /* Azul oficial (azul petróleo): botones, CTA y acentos */
-  --c-primary-dark: #1F4F5A;
+  --c-primary: #FF0000;      /* Rojo corporativo (el del logo): botones, CTA y acentos */
+  --c-primary-dark: #CC0000; /* Hover de botones */
   --c-accent: #C9B99A;       /* Arena: detalles */
   --c-stone: #F4F1EC;        /* Piedra: fondos suaves */
 
@@ -25,7 +25,7 @@
   --c-eyebrow: var(--c-primary);
   --c-on-primary: #ffffff;
   --c-on-accent: var(--c-ink);
-  --c-focus: #2F6F7E;
+  --c-focus: #CC0000;
 
   /* Tipografía */
   --font-head: 'Playfair Display', Georgia, serif;
