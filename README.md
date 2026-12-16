@@ -10,7 +10,7 @@ Landing page de **Cristalería López Gijón** (variante formal, paleta A), eleg
 ## Marca
 - Logotipos en vector en `assets/img/marca/` (`logo.svg`, `logo-blanco.svg`, `favicon.svg`), extraídos del PDF oficial
 - Colores del logo: rojo `#FF0000` y gris `#2B2A29`
-- Azul oficial de la web: `#2F6F7E` (azul petróleo), definido en `css/atoms/tokens.css` como `--c-primary`
+- Color principal de la web: rojo corporativo `#FF0000`, definido en `css/atoms/tokens.css` como `--c-primary`
 
 ## Previsualización
 GitHub Pages desde la rama `main`:
